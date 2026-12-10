@@ -1039,5 +1039,23 @@
       "LIGHTNING.REPLACEMENT_CYCLING_RACE"
     ],
     "status": "UNATTESTED_NEW_RELEASE"
+  },
+  {
+    "timestamp_utc": "2026-12-10T07:22:53.596965+00:00",
+    "project_id": "seedsigner",
+    "upstream_url": "https://github.com/SeedSigner/seedsigner",
+    "previous_tag": "0.8.7",
+    "detected_tag": "0.8.8",
+    "diff_bytes": 872118,
+    "detected_smells": [
+      "BOUNDARY.EMPTY_ZERO_LENIENCY",
+      "COINJOIN.TELEMETRY_OR_TRACKING_INJECTION",
+      "CONSENSUS.POLICY_VS_CONSENSUS_DRIFT",
+      "CRYPTO.PROOF_CACHE_KEY_COLLISION_REUSE",
+      "HW.CHANGE_DESCRIPTOR_DESYNC",
+      "HW.TRNG_SILENT_FALLBACK_PRNG",
+      "LIGHTNING.REPLACEMENT_CYCLING_RACE"
+    ],
+    "status": "UNATTESTED_NEW_RELEASE"
   }
 ]
