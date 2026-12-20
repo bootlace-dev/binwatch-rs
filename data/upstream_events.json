@@ -1057,5 +1057,15 @@
       "LIGHTNING.REPLACEMENT_CYCLING_RACE"
     ],
     "status": "UNATTESTED_NEW_RELEASE"
+  },
+  {
+    "timestamp_utc": "2026-12-20T19:49:07.304253+00:00",
+    "project_id": "bitcoin_core",
+    "upstream_url": "https://bitcoincore.org/bin",
+    "previous_tag": "v32.1",
+    "detected_tag": "v32.2",
+    "diff_bytes": 0,
+    "detected_smells": [],
+    "status": "UNATTESTED_NEW_RELEASE"
   }
 ]
